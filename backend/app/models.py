@@ -8,13 +8,9 @@ class PriorityLevel(str, enum.Enum):
     LOW = "low"
     MEDIUM = "medium"
     HIGH = "high"
-    URGENT = "urgent"
-    CRITICAL = "critical"
 
 
 PRIORITY_ORDER = {
-    "critical": 5,
-    "urgent": 4,
     "high": 3,
     "medium": 2,
     "low": 1,

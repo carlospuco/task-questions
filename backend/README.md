@@ -120,7 +120,7 @@ Usa **SQLite** — un archivo `tasks.db` que se crea solo la primera vez que arr
 | `id` | int | PK auto-incremental |
 | `title` | string (max 200) | Título requerido |
 | `description` | string (max 1000) | Detalle opcional |
-| `priority` | enum | `low` · `medium` · `high` |
+| `priority` | enum | `low` · `medium` · `high` (Baja · Media · Alta) |
 | `completed` | bool | `false` por defecto |
 | `created_at` | datetime | Se asigna automáticamente |
 | `updated_at` | datetime | Se actualiza en cada PUT |
@@ -129,12 +129,12 @@ El campo calculado `priority_score` no se guarda en BD — se calcula al seriali
 
 ### Lógica de prioridad
 
-Cada nivel tiene un puntaje interno:
+El sistema maneja **3 niveles** con un puntaje interno:
 
 ```
-high   → 3
-medium → 2
-low    → 1
+high   → 3  (Alta)
+medium → 2  (Media)
+low    → 1  (Baja)
 ```
 
 Al listar tareas se ordenan así:
@@ -172,7 +172,7 @@ GET /tasks?completed=false&priority=high
 
 ### Ejemplos de body
 
-**Crear tarea (`POST /tasks`):**
+**Crear tarea (`POST /tasks`)** — `priority` acepta `low`, `medium` o `high`:
 ```json
 {
   "title": "Revisar póliza vida",

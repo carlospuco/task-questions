@@ -32,16 +32,14 @@ tareas-priorizadas/
 ### Lógica de Prioridad
 
 Las tareas se ordenan por:
-1. **Puntaje de prioridad** (descendente): Crítica=5, Urgente=4, Alta=3, Media=2, Baja=1
+1. **Puntaje de prioridad** (descendente): Alta=3, Media=2, Baja=1
 2. **Fecha de creación** (ascendente) — criterio de desempate
 
-| Nivel    | Score | Color   |
-|----------|-------|---------|
-| Crítica  | 5     | Rojo    |
-| Urgente  | 4     | Rojo    |
-| Alta     | 3     | Amarillo|
-| Media    | 2     | Azul    |
-| Baja     | 1     | Gris    |
+| Nivel  | Score | Color                        |
+|--------|-------|------------------------------|
+| Alta   | 3     | Terra Cotta `#ED6A5A`        |
+| Media  | 2     | Pale Spring Bud `#F4F1BB`   |
+| Baja   | 1     | Opal `#9BC1BC`               |
 
 ---
 
@@ -136,8 +134,8 @@ La app estará en `http://localhost:4200`
 
 ```
 GET /tasks?completed=false          # Solo pendientes
-GET /tasks?priority=critical        # Solo críticas
-GET /tasks?completed=false&priority=urgent
+GET /tasks?priority=high            # Solo alta prioridad
+GET /tasks?completed=false&priority=medium
 ```
 
 ### Ejemplo de cuerpo para POST /tasks
@@ -146,7 +144,7 @@ GET /tasks?completed=false&priority=urgent
 {
   "title": "Revisar propuesta de seguro",
   "description": "Revisar cálculos actuariales antes del jueves",
-  "priority": "urgent"
+  "priority": "high"
 }
 ```
 

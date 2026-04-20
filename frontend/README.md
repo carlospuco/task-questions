@@ -193,11 +193,13 @@ frontend/
 
 ### Niveles de prioridad y colores
 
-| Nivel | Label | Color de chip | Franja lateral |
-|-------|-------|--------------|----------------|
-| `low` | Baja | Opal `#9BC1BC` | Verde grisáceo |
-| `medium` | Media | Pale Spring Bud `#F4F1BB` | Amarillo suave |
-| `high` | Alta | Terra Cotta `#ED6A5A` | Rojo-naranja |
+El sistema tiene **3 niveles** (sin urgente ni crítica):
+
+| Nivel | Label | Score | Color de chip | Franja lateral |
+|-------|-------|-------|--------------|----------------|
+| `low` | Baja | 1 | Opal `#9BC1BC` | Verde grisáceo |
+| `medium` | Media | 2 | Pale Spring Bud `#F4F1BB` | Amarillo suave |
+| `high` | Alta | 3 | Terra Cotta `#ED6A5A` | Rojo-naranja |
 
 La lista siempre llega **pre-ordenada desde el backend** (alta → media → baja).
 
