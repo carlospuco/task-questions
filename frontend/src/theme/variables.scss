@@ -1,0 +1,124 @@
+
+:root {
+  /* Primary: Robin Egg Blue */
+  --ion-color-primary: #36C9C6;
+  --ion-color-primary-rgb: 54, 201, 198;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #2fb0ae;
+  --ion-color-primary-tint: #4acfcc;
+
+  /* Secondary: Opal (Baja prioridad) */
+  --ion-color-secondary: #9BC1BC;
+  --ion-color-secondary-rgb: 155, 193, 188;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-shade: #88aaa5;
+  --ion-color-secondary-tint: #a5c7c3;
+
+  /* Tertiary: Opal (alias) */
+  --ion-color-tertiary: #9BC1BC;
+  --ion-color-tertiary-rgb: 155, 193, 188;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-shade: #88aaa5;
+  --ion-color-tertiary-tint: #a5c7c3;
+
+  /* Success: verde para checkmarks */
+  --ion-color-success: #2dd36f;
+  --ion-color-success-rgb: 45, 211, 111;
+  --ion-color-success-contrast: #000000;
+  --ion-color-success-shade: #28ba62;
+  --ion-color-success-tint: #42d77d;
+
+  /* Warning: Pale Spring Bud (Media prioridad) */
+  --ion-color-warning: #F4F1BB;
+  --ion-color-warning-rgb: 244, 241, 187;
+  --ion-color-warning-contrast: #333333;
+  --ion-color-warning-shade: #d7d4a4;
+  --ion-color-warning-tint: #f5f2c2;
+
+  /* Danger: Terra Cotta (Alta prioridad) */
+  --ion-color-danger: #ED6A5A;
+  --ion-color-danger-rgb: 237, 106, 90;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-shade: #d15d4f;
+  --ion-color-danger-tint: #ef796b;
+
+  /* Dark */
+  --ion-color-dark: #0C1E1E;
+  --ion-color-dark-rgb: 12, 30, 30;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-shade: #0a1a1a;
+  --ion-color-dark-tint: #243535;
+
+  /* Medium */
+  --ion-color-medium: #92949c;
+  --ion-color-medium-rgb: 146, 148, 156;
+  --ion-color-medium-contrast: #000000;
+  --ion-color-medium-shade: #808289;
+  --ion-color-medium-tint: #9d9fa6;
+
+  /* Light: Alabaster */
+  --ion-color-light: #E6EBE0;
+  --ion-color-light-rgb: 230, 235, 224;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-shade: #caced8;
+  --ion-color-light-tint: #e9ede3;
+}
+
+/* =====================================================
+   MODO OSCURO — teal profundo
+   ===================================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-background-color:         #0C1E1E;
+    --ion-background-color-rgb:     12, 30, 30;
+
+    --ion-text-color:               #FFFFFF;
+    --ion-text-color-rgb:           255, 255, 255;
+
+    --ion-color-step-50:            #132929;
+    --ion-color-step-100:           #1A3333;
+    --ion-color-step-150:           #213E3E;
+    --ion-color-step-200:           #284848;
+    --ion-color-step-250:           #2F5353;
+    --ion-color-step-300:           #365D5D;
+    --ion-color-step-350:           #3D6868;
+    --ion-color-step-400:           #447272;
+    --ion-color-step-450:           #4B7D7D;
+    --ion-color-step-500:           #528787;
+    --ion-color-step-550:           #599292;
+    --ion-color-step-600:           #609C9C;
+    --ion-color-step-650:           #67A7A7;
+    --ion-color-step-700:           #6EB1B1;
+    --ion-color-step-750:           #75BCBC;
+    --ion-color-step-800:           #7CC6C6;
+    --ion-color-step-850:           #83D1D1;
+    --ion-color-step-900:           #8ADBDB;
+    --ion-color-step-950:           #FFFFFF;
+
+    --ion-item-background:          #132929;
+    --ion-toolbar-background:       #0C1E1E;
+    --ion-tab-bar-background:       #0C1E1E;
+    --ion-card-background:          #1A3333;
+    --ion-border-color:             #2A4F4F;
+
+    --ion-color-medium:             #9BC1BC;
+    --ion-color-medium-rgb:         155, 193, 188;
+
+    --ion-color-light:              #1A3333;
+    --ion-color-light-rgb:          26, 51, 51;
+    --ion-color-light-contrast:     #ffffff;
+  }
+}
+
+body.dark {
+  --ion-background-color:         #0C1E1E;
+  --ion-background-color-rgb:     12, 30, 30;
+  --ion-text-color:               #FFFFFF;
+  --ion-text-color-rgb:           255, 255, 255;
+  --ion-item-background:          #132929;
+  --ion-toolbar-background:       #0C1E1E;
+  --ion-card-background:          #1A3333;
+  --ion-border-color:             #2A4F4F;
+  --ion-color-light:              #1A3333;
+  --ion-color-light-contrast:     #ffffff;
+}
